@@ -1,0 +1,6 @@
+openai>=1.0.0
+supermemory>=0.1.0
+pillow>=10.0.0
+pillow-heif>=0.15.0
+python-dotenv>=1.0.0
+pydantic>=2.0.0

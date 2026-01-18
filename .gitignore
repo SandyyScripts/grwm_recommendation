@@ -1,0 +1,19 @@
+# Environment
+.env
+.python-version
+__pycache__/
+*.pyc
+
+# Output directories
+outfits/
+
+# Images (user adds their own)
+images/
+clothe_images/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
